@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sergio Vega · ¿Lo sabes? · Test de un minuto para padres de ESO</title>
+<meta name="description" content="Siete preguntas sobre los estudios de tu hijo. Contesta «lo sé» o «no lo sé» y mira cuántas cosas no está vigilando nadie.">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://formacion.sergiovega.es/test/">
+<meta property="og:title" content="¿Sabes qué no entendió hoy en clase?">
+<meta property="og:description" content="Siete preguntas sobre los estudios de tu hijo. Un minuto.">
+<meta property="og:site_name" content="Sergio Vega">
+<meta property="og:locale" content="es_ES">
+<meta name="theme-color" content="#FBF8F2">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@600&family=Inter:wght@400;500;600;700;800&display=swap">
+<style>
+:root{--papel:#FBF8F2;--verde:#1F4D3A;--verde-claro:#2E6B51;--tinta:#17170F;--tinte:#E8EDE6;--gris:#6E6E64;--linea:#DCD8CE;--texto:#2B2B22;--wa:#1E8E3E;
+  --sans:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;color-scheme:light}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--papel);color:var(--texto);font-family:var(--sans);font-size:17px;line-height:1.6}
+.wrap{max-width:560px;margin:0 auto;padding:0 18px 40px}
+header{padding:18px 0 0}
+.wordmark{font-family:"Source Serif 4",Georgia,serif;font-size:19px;font-weight:600;color:var(--tinta);margin:0}
+.wordmark::after{content:"";display:block;width:26px;height:3px;background:var(--verde);margin-top:5px}
+h1{font-size:34px;line-height:1.1;font-weight:800;letter-spacing:-.025em;color:var(--tinta);margin:26px 0 0;text-wrap:balance}
+h1 em{font-style:normal;color:var(--verde)}
+.intro{margin:14px 0 0;color:#4A4A40}
+.intro b{color:var(--tinta)}
+.caja{background:#fff;border:1px solid var(--linea);border-radius:14px;padding:22px 18px;margin:24px 0 0;box-shadow:0 10px 30px rgba(23,23,15,.07)}
+.btn{display:block;width:100%;border:0;border-radius:10px;background:var(--verde);color:#fff;font:700 18px/1.2 var(--sans);padding:17px 16px;cursor:pointer;text-align:center;text-decoration:none}
+.btn:active{transform:translateY(1px)}
+.btn[disabled]{opacity:.6}
+.meta{font-size:14px;color:var(--gris);text-align:center;margin:10px 0 0}
+.qn{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--verde);margin:0}
+.bar{height:6px;background:var(--tinte);border-radius:3px;margin:10px 0 18px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--verde);transition:width .25s}
+.qt{font-size:23px;line-height:1.25;font-weight:800;color:var(--tinta);margin:0 0 22px;letter-spacing:-.01em;min-height:3.75em}
+.dos{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.dos button{border:2px solid var(--verde);background:#fff;color:var(--verde);border-radius:10px;font:700 17px/1.2 var(--sans);padding:16px 8px;cursor:pointer}
+.dos button:active{background:var(--tinte)}
+.atras{background:none;border:0;color:var(--gris);font:500 14px var(--sans);margin:14px 0 0;padding:4px 0;cursor:pointer;text-decoration:underline}
+.res-k{font-size:14px;font-weight:700;color:var(--gris);margin:0}
+.res-n{font-size:46px;line-height:1;font-weight:800;color:var(--tinta);margin:6px 0 12px;letter-spacing:-.03em}
+.res-n small{font-size:22px;color:var(--gris);font-weight:700}
+.band{font-size:18px;line-height:1.5;margin:0 0 14px}
+.band strong{color:var(--tinta)}
+.lista{margin:0 0 6px;padding:0;list-style:none;border-top:1px solid var(--linea)}
+.lista li{padding:9px 0 9px 28px;border-bottom:1px solid var(--linea);position:relative;font-size:16px;line-height:1.4}
+.lista li::before{content:"?";position:absolute;left:0;top:9px;width:20px;height:20px;border-radius:50%;background:var(--tinte);color:var(--verde);font-weight:800;font-size:13px;line-height:20px;text-align:center}
+.llamo{border-top:3px solid var(--verde);margin:22px 0 0;padding:18px 0 0}
+.llamo h2{font-size:24px;line-height:1.2;font-weight:800;color:var(--tinta);margin:0 0 6px;letter-spacing:-.02em}
+.llamo p{margin:0 0 14px}
+label.l{display:block;font-size:14px;font-weight:600;color:var(--tinta);margin:12px 0 5px}
+input[type=text],input[type=tel],input[type=email]{width:100%;font:400 17px var(--sans);padding:13px 12px;border:1.5px solid #BDB8AC;border-radius:9px;background:#fff;color:var(--tinta)}
+input:focus{outline:2px solid var(--verde-claro);border-color:var(--verde-claro)}
+.cuando{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.cuando label{display:block;border:1.5px solid #BDB8AC;border-radius:9px;padding:12px 8px;text-align:center;font-weight:600;font-size:16px;cursor:pointer;background:#fff}
+.cuando input{position:absolute;opacity:0;pointer-events:none}
+.cuando label.on{border-color:var(--verde);background:var(--tinte);color:var(--verde)}
+.ok{display:flex;gap:10px;align-items:flex-start;font-size:14px;line-height:1.45;color:#4A4A40;margin:14px 0 16px}
+.ok input{margin-top:3px;width:18px;height:18px;flex:none;accent-color:var(--verde)}
+.ok a{color:var(--verde)}
+.err{display:none;background:#FCEDEA;color:#8A2A16;border-radius:8px;padding:10px 12px;font-size:15px;margin:0 0 12px}
+.otra{margin:20px 0 0;padding:16px 0 0;border-top:1px dashed var(--linea);text-align:center}
+.otra p{font-size:15px;color:var(--gris);margin:0 0 10px}
+.wa{display:inline-block;border-radius:10px;background:var(--wa);color:#fff;font:700 16px var(--sans);padding:13px 18px;text-decoration:none}
+.hecho h2{font-size:26px;line-height:1.2;font-weight:800;color:var(--tinta);margin:0 0 10px}
+.hecho .num{font-weight:800;color:var(--tinta);white-space:nowrap}
+.firma{font-family:"Source Serif 4",Georgia,serif;font-size:19px;color:var(--tinta);margin:18px 0 0}
+footer{max-width:560px;margin:0 auto;padding:22px 18px 30px;font-size:13px;color:var(--gris);text-align:center}
+footer a{color:var(--gris)}
+[hidden]{display:none!important}
+.ck{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--linea);box-shadow:0 -8px 24px rgba(0,0,0,.08);padding:14px 16px;display:none;z-index:9}
+.ck.on{display:block}
+body:has(.ck.on){padding-bottom:170px}
+.ck p{margin:0 0 10px;font-size:14px;line-height:1.45}
+.ck a{color:var(--verde)}
+.ck div{display:flex;gap:8px}
+.ck button{flex:1;border-radius:8px;font:600 15px var(--sans);padding:11px;cursor:pointer}
+.ck .no{background:#fff;border:1.5px solid #BDB8AC;color:var(--texto)}
+.ck .si{background:var(--verde);border:0;color:#fff}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><p class="wordmark">Sergio Vega</p></header>
+
+<h1>¿Sabes qué <em>no entendió hoy</em> en clase?</h1>
+<p class="intro">Siete preguntas sobre los estudios de tu hijo. Solo tienes que contestar <b>«lo sé»</b> o <b>«no lo sé»</b>. Al final verás cuántas cosas no está vigilando nadie.</p>
+
+<div class="caja" id="caja">
+
+  <!-- inicio -->
+  <div id="s-ini">
+    <button class="btn" id="go" type="button">Empezar el test</button>
+    <p class="meta">1 minuto · 7 preguntas · sin dar tu correo</p>
+  </div>
+
+  <!-- preguntas -->
+  <div id="s-q" hidden>
+    <p class="qn" id="qn">Pregunta 1 de 7</p>
+    <div class="bar"><i id="bar"></i></div>
+    <p class="qt" id="qt"></p>
+    <div class="dos">
+      <button type="button" data-a="0">Sí, lo sé</button>
+      <button type="button" data-a="1">No lo sé</button>
+    </div>
+    <button class="atras" id="atras" type="button" hidden>← Volver a la anterior</button>
+  </div>
+
+  <!-- resultado -->
+  <div id="s-res" hidden>
+    <p class="res-k">Cosas de sus estudios que nadie vigila</p>
+    <p class="res-n"><span id="pts">0</span> <small>de 7</small></p>
+    <p class="band" id="band"></p>
+    <ul class="lista" id="lista"></ul>
+
+    <div class="llamo">
+      <h2>Te llamo y te explico tu resultado.</h2>
+      <p>Quince minutos, sin compromiso. Te digo qué haría yo con lo que te ha salido.</p>
+      <form id="f" novalidate>
+        <label class="l" for="nombre">Tu nombre</label>
+        <input type="text" id="nombre" name="fields[name]" autocomplete="given-name">
+        <label class="l" for="tel">Tu teléfono</label>
+        <input type="tel" id="tel" name="fields[phone]" autocomplete="tel" inputmode="tel" placeholder="6XX XXX XXX">
+        <label class="l" for="email">Tu correo</label>
+        <input type="email" id="email" name="fields[email]" autocomplete="email" inputmode="email">
+        <input type="text" id="f-web" name="sv_web" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+        <label class="l">¿Cuándo te viene mejor?</label>
+        <div class="cuando" id="cuando"></div>
+        <label class="ok"><input type="checkbox" id="acepto"><span>Acepto que Sergio me llame y me escriba sobre mi resultado. Me puedo dar de baja cuando quiera. He leído la <a href="https://formacion.sergiovega.es/privacidad.html" target="_blank" rel="noopener">política de privacidad</a>.</span></label>
+        <p class="err" id="err"></p>
+        <button class="btn" id="btn" type="submit">Quiero que me llames</button>
+      </form>
+      <div class="otra">
+        <p>¿Prefieres no dejar el teléfono?</p>
+        <a class="wa" id="wa" href="#" target="_blank" rel="noopener" data-wa="resultado">Escribirme por WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- hecho -->
+  <div id="s-ok" class="hecho" hidden>
+    <h2>Hecho. Te llamo <span id="cuandoTxt">esta tarde</span>.</h2>
+    <p>Te llamaré desde el <span class="num">672 90 75 94</span>. Guárdalo para saber que soy yo.</p>
+    <p>Si antes quieres contarme algo, escríbeme por <a href="https://wa.me/34672907594" target="_blank" rel="noopener" data-wa="hecho" style="color:var(--verde)">WhatsApp</a>.</p>
+    <p class="firma">Sergio<br>Todo irá bien.</p>
+  </div>
+
+</div>
+</div>
+
+<footer>sergio vega · enseño a estudiar · <a href="https://formacion.sergiovega.es/privacidad.html">Aviso legal y privacidad</a></footer>
+
+<div class="ck" id="ck" role="dialog" aria-label="Cookies"><p>Uso una cookie de Meta (Facebook e Instagram) solo para saber si mis anuncios funcionan. ¿Me dejas? <a href="https://formacion.sergiovega.es/privacidad.html#cookies" target="_blank" rel="noopener">Más información</a></p><div><button class="no" id="ckNo" type="button">Rechazar</button><button class="si" id="ckSi" type="button">Aceptar</button></div></div>
+
+<script>
+(function(){
+  var PIXEL='2905745056493774',KEY='eae_ck',MAX=180*864e5;
+  var ck=document.getElementById('ck');
+  // el correo y el nombre que llegan del email se leen y se quitan de la dirección antes de cargar el píxel
+  try{var q=new URLSearchParams(location.search);if(q.has('e')||q.has('n')){window.__eaeQ=location.search;q.delete('e');q.delete('n');var r=q.toString();history.replaceState(null,'',location.pathname+(r?'?'+r:'')+location.hash);}}catch(e){}
+  function leer(){try{var v=JSON.parse(localStorage.getItem(KEY));if(v&&Date.now()-v.t<MAX)return v.s;}catch(e){}return null;}
+  function guardar(s){try{localStorage.setItem(KEY,JSON.stringify({s:s,t:Date.now()}));}catch(e){}}
+  function cargar(){
+    if(window.fbq||!/^\d{10,20}$/.test(PIXEL))return;
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init',PIXEL);fbq('track','PageView');
+  }
+  var s=leer();
+  if(s==='si'){cargar();}else if(s===null){ck.classList.add('on');}
+  document.getElementById('ckSi').addEventListener('click',function(){guardar('si');ck.classList.remove('on');cargar();});
+  document.getElementById('ckNo').addEventListener('click',function(){guardar('no');ck.classList.remove('on');});
+})();
+</script>
+<script>
+(function(){
+  var Q=[
+    '¿Sabes qué exámenes tiene tu hijo esta semana y qué entra en cada uno?',
+    '¿Sabes qué no entendió hoy en clase?',
+    '¿Sabes si apunta todos los deberes en la agenda?',
+    '¿Sabes cuánto estudia de verdad cada tarde, sin el móvil?',
+    '¿Sabes si estudia con su material o solo lo lee?',
+    '¿Sabes qué materia le cuesta más y por qué?',
+    '¿Sabes en qué falló en su último examen?'
+  ];
+  var CORTO=[
+    'Qué exámenes tiene esta semana y qué entra',
+    'Qué no entendió hoy en clase',
+    'Si apunta todos los deberes',
+    'Cuánto estudia de verdad cada tarde',
+    'Si estudia con su material o solo lo lee',
+    'Qué materia le cuesta más y por qué',
+    'En qué falló en su último examen'
+  ];
+  var BANDS=[
+    '<strong>Lo tienes controlado.</strong> Pero saber dónde falla no es lo mismo que arreglarlo.',
+    '<strong>Hay huecos que nadie está mirando.</strong> Y en la ESO, lo que no se mira hoy aparece en el examen del viernes.',
+    '<strong>Tu hijo estudia solo y nadie sabe si le sirve.</strong> No digo que vaya mal: digo que no lo sabes.'
+  ];
+  var URL='https://assets.mailerlite.com/jsonp/2452730/forms/206918993257170132/subscribe';
+  var WA='34672907594';
+  var i=0,ans=[];
+  function $(id){return document.getElementById(id);}
+  function sig(n,x){try{if(typeof fbq==='function')fbq('trackCustom',n,x||{});}catch(e){}}
+  function pts(){var s=0;for(var k=0;k<ans.length;k++)s+=ans[k];return s;}
+  function band(s){return s===0?BANDS[0]:(s<=3?BANDS[1]:BANDS[2]);}
+  function show(){
+    $('qn').textContent='Pregunta '+(i+1)+' de 7';
+    $('qt').textContent=Q[i];
+    $('bar').style.width=Math.round(i/7*100)+'%';
+    $('atras').hidden=(i===0);
+  }
+
+  // datos que llegan desde el correo (?e=correo&n=nombre)
+  try{
+    var u=new URLSearchParams(window.__eaeQ||location.search);
+    var e=u.get('e')||'',n=u.get('n')||'';
+    if(e&&e.indexOf('{$')<0&&/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(e))$('email').value=e;
+    if(n&&n.indexOf('{$')<0)$('nombre').value=n;
+  }catch(x){}
+
+  // cuándo llamar: de noche ya no se ofrece «esta tarde»
+  var h=new Date().getHours();
+  var OPC=(h>=19)?['Mañana por la mañana','Mañana por la tarde']:(h<7?['Esta mañana','Esta tarde']:['Esta tarde','Mañana']);
+  var cu=$('cuando'),elegido='';
+  OPC.forEach(function(t,k){
+    var l=document.createElement('label');
+    l.innerHTML='<input type="radio" name="cl" value="'+t+'">'+t;
+    l.addEventListener('click',function(){elegido=t;Array.prototype.forEach.call(cu.children,function(c){c.classList.remove('on');});l.classList.add('on');});
+    cu.appendChild(l);
+  });
+
+  $('go').addEventListener('click',function(){$('s-ini').hidden=true;$('s-q').hidden=false;i=0;ans=[];show();sig('EaeTestStart');});
+  Array.prototype.forEach.call(document.querySelectorAll('#s-q [data-a]'),function(b){
+    b.addEventListener('click',function(){
+      ans[i]=+b.getAttribute('data-a');i++;
+      if(i<7){show();}
+      else{
+        var s=pts();
+        $('s-q').hidden=true;$('s-res').hidden=false;
+        $('pts').textContent=s;$('band').innerHTML=band(s);
+        var L=$('lista');L.innerHTML='';
+        ans.forEach(function(a,k){if(a===1){var li=document.createElement('li');li.textContent=CORTO[k];L.appendChild(li);}});
+        L.hidden=(s===0);
+        $('wa').href='https://wa.me/'+WA+'?text='+encodeURIComponent('Hola Sergio, he hecho el test de los estudios de mi hijo ('+s+' de 7).');
+        $('caja').scrollIntoView({behavior:'smooth',block:'start'});
+        sig('EaeTestDone',{puntos:s});
+      }
+    });
+  });
+  $('atras').addEventListener('click',function(){if(i>0){i--;ans.length=i;show();}});
+
+  function fail(t){var e=$('err');e.textContent=t;e.style.display='block';$('btn').disabled=false;$('btn').textContent='Quiero que me llames';}
+  $('f').addEventListener('submit',function(ev){
+    ev.preventDefault();$('err').style.display='none';
+    var nom=$('nombre').value.trim(),tel=$('tel').value.replace(/[^\d+]/g,'').replace(/^0034/,'+34'),mail=$('email').value.trim();
+    if(!nom)return fail('Falta tu nombre.');
+    if(!/^(\+?34)?[6789]\d{8}$/.test(tel))return fail('Revisa el teléfono: tiene que tener 9 cifras.');
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(mail))return fail('Revisa el correo: parece que falta algo.');
+    if(!elegido)return fail('Dime cuándo te viene mejor que te llame.');
+    if(!$('acepto').checked)return fail('Para llamarte necesito que marques la casilla.');
+    if(($('f-web').value||'').length){$('s-res').hidden=true;$('s-ok').hidden=false;return;}
+    var btn=$('btn');btn.disabled=true;btn.textContent='Enviando…';
+    var body=new URLSearchParams();
+    body.append('fields[name]',nom);body.append('fields[phone]',tel);body.append('fields[email]',mail);
+    var ah=new Date();body.append('fields[cuando_llamar]',elegido+' (pedido el '+ah.toLocaleDateString('es-ES')+' a las '+ah.getHours()+'h)');body.append('fields[test_puntos]',String(pts()));
+    body.append('ml-submit','1');body.append('anticsrf','true');
+    fetch(URL,{method:'POST',body:body,headers:{'Accept':'application/json'}})
+      .then(function(r){return r.json();})
+      .then(function(j){
+        if(!(j&&j.success))throw new Error('ml');
+        $('s-res').hidden=true;$('s-ok').hidden=false;
+        $('cuandoTxt').textContent=elegido.charAt(0).toLowerCase()+elegido.slice(1);
+        $('caja').scrollIntoView({behavior:'smooth',block:'start'});
+        try{if(typeof fbq==='function')fbq('track','Lead',{content_name:'Test lo sabes'});}catch(e){}
+        sig('EaeTestLlamada',{puntos:pts()});
+      })
+      .catch(function(){fail('No se ha podido enviar. Prueba otra vez o escríbeme por WhatsApp, aquí abajo.');});
+  });
+})();
+document.addEventListener('click',function(ev){var a=ev.target&&ev.target.closest?ev.target.closest('a[data-wa]'):null;if(!a)return;try{if(typeof fbq==='function'){fbq('track','Contact');fbq('trackCustom','WhatsAppClick',{donde:a.getAttribute('data-wa')});}}catch(e){}});
+</script>
+</body>
+</html>
